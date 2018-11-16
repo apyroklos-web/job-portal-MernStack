@@ -22,7 +22,7 @@ function get_jobs(data){
   return function(dispatch) {
   
   
-    axios.get(rootURL+"/jobs",{params:{location:data
+    axios.get(rootURL+"/jobs",{params:{skills:data
     }}).then(res=>{
         console.log("Get t Action",res);
         
