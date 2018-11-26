@@ -28,5 +28,11 @@ module.exports = {
     username: process.env.NEO4J_USERNAME,
     password: process.env.NEO4J_PASSWORD
 
+  },
+  kafkaUri: process.env.KAFKAURI,
+  topic: {
+    response: process.env.RESPONSE_TOPIC,
+    user: process.env.USER_REQUEST_TOPIC,
+    search: process.env.SEARCH_REQUEST_TOPIC
   }
 }
