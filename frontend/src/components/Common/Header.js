@@ -248,20 +248,20 @@ class Header extends Component {
 					<nav>
 						<ul>
 							<li>
-								<a href="#" title="">
+								<Link to="/applicanthome">
 									<div>
 										<i className="fa fa-home header-icons"></i>
 									</div>
 									Home
-								</a>
+								</Link>
 							</li>
 							<li>
-									<a href="#" title="">
+									<Link to="/applicantconnection">
 										<div>
 											<i className="fa fa-user-friends header-icons"></i>
 										</div>
 										My Network
-									</a>
+									</Link>
 								</li>
 							<li>
 									<Link to= "/jobshome">
@@ -269,14 +269,6 @@ class Header extends Component {
 											<i className="fa fa-briefcase header-icons"></i>
 										</div>
 										Jobs
-									</Link>
-							</li>
-							<li>
-									<Link to= "/postedjobs">
-										<div>
-											<i className="fa fa-briefcase header-icons"></i>
-										</div>
-										Posted Jobs
 									</Link>
 							</li>
 							<li>
