@@ -267,20 +267,20 @@ class Header extends Component {
 					<nav>
 						<ul>
 							<li>
-								<a href="#" title="">
+								<Link to="/applicanthome">
 									<div>
 										<i className="fa fa-home header-icons"></i>
 									</div>
 									Home
-								</a>
+								</Link>
 							</li>
 							<li>
-									<a href="#" title="">
+									<Link to="/applicantconnection">
 										<div>
 											<i className="fa fa-user-friends header-icons"></i>
 										</div>
 										My Network
-									</a>
+									</Link>
 								</li>
 							<li>
 									<Link to= "/jobshome">
